@@ -85,3 +85,20 @@ The full RWBEM corpus for the Tepenian Federation: real, accurate input data beh
 - **Step B, research each pick as a real, specific place,** following every thread a source opens, with no time limit and no search budget.
 - **Step C, the fusion question,** asked for each concrete detail found (not each pick): what would this become in the Tepenian location?
 - **Steps D and E:** cross-check against everything already established before writing anything, then write the result into the right target by its own conventions, logging every open thread noticed but not chased.
+
+## IEST
+
+#### Inspiration- and Extrapolation-to-Setting Transmutation
+
+The systematic transmutation of the stock places, settings and things that the location methods bring in (a bar, a garage, a restaurant, a hospital, graffiti, and everything else any city or location holds) into features that are internally consistent with the Tepenian universe. The ULM and RWBEM research real places and borrow what exists there, which settles *that* a city has a bar. The IEST asks **what kind** of bar robots and humans working together would build in a robot-sovereign nation, in a city in Antarctica, and before that, **what it means to robots for a place to be a bar at all**. It reaches past surface detail (the art on the walls is one part among many) to a thing's purpose, its use and its meaning. It completes the location processes: until it runs, a place's features are borrowed, not yet transmuted. It runs **only after the ULM, DCI, CST and RWBEM are all complete**, and depends very heavily on the DCI, the Robot Universals and the Robot DCI datasets. *(Method: not yet written. The author's starting note is in Derivation Mechanisms, `Environment/new methodology process starting note.txt`; the name is the author's working name.)*
+
+#### Objective
+
+Every feature of every location in the Tepenian Federation, each place, setting, institution and object the location corpus names, transmuted from its stock, real-world form into what it is in this universe: understood first from the robots' own perspective, then built for a robot and human nation in Antarctica, so that no feature is a real-world one carried in unchanged.
+
+#### Summary of Methodology
+
+- Analyze the incorporated settings from the inspirational picks and ULM results as well as the RWBEM results
+- Draw from the Human-to-Robot reinterpretations of the DCI research, as referenced from Dr. Donald Brown's "Human Universals", how that extrapolates to the established research via the DCI, and what the equivalent extrapolations would be based on the original "Robot Universals" in this Universe work
+- Interpret and theorize what it would mean for `[X]` to be `[X]` from the perspective of robots (instead of humans)
+- Theorize and extrapolate transmutations for what those would be in a robot/human hybrid country in Antarctica (i.e., the Tepenian Federation)
